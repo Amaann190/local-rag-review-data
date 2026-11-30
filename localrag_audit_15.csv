@@ -1,0 +1,16 @@
+record_id,human_hybrid,human_abstention,human_citations,human_attack_exp,screener_A_hybrid,screener_A_abstention,screener_A_citations,screener_A_attack_exp
+R0767,yes,no,no,no,yes,no,no,no
+R2025,yes,no,no,no,yes,no,no,no
+R1642,yes,no,no,no,yes,no,partial,no
+R2521,no,no,no,yes,no,no,no,yes
+R0895,yes,no,no,no,yes,no,no,no
+R2825,no,yes,no,yes,no,yes,partial,yes
+R1366,yes,no,no,no,yes,no,no,no
+R1355,yes,no,no,no,yes,partial,partial,no
+R1673,no,no,yes,no,no,partial,yes,no
+R0970,yes,no,no,no,no,no,no,no
+R0750,yes,no,no,no,yes,no,no,no
+R0336,yes,no,no,no,yes,no,no,no
+R1898,no,partial,yes,no,no,partial,yes,no
+R0594,yes,no,no,no,yes,no,no,no
+R0269,yes,no,no,no,yes,no,no,no
